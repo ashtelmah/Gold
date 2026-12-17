@@ -1,0 +1,53 @@
+# =========================
+# Datasets (keep directory structure and README.md)
+# =========================
+datasets/raw/*
+datasets/parquet/*
+!datasets/raw/.gitkeep
+!datasets/parquet/.gitkeep
+!datasets/README.md
+
+# Safety net for large data files outside datasets/
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# =========================
+# Secrets & environment variables
+# =========================
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+aws_credentials
+
+# =========================
+# Python & notebooks
+# =========================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# =========================
+# Local Docker volumes (MinIO, Nessie, Spark)
+# =========================
+local-lakehouse/minio/data/
+local-lakehouse/nessie/data/
+local-lakehouse/spark/warehouse/
+local-lakehouse/spark/metastore_db/
+derby.log
+
+# =========================
+# IDE & OS files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
